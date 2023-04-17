@@ -19,3 +19,6 @@ As a signed-in user, I should see an "Appointments" panel. In this panel I shoul
 
 ***
 ## **TBD - Partial Feature: Medical Specialty**
+
+***
+## **TBD - Partial Feature: Reviews**
