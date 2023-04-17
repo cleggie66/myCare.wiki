@@ -10,7 +10,7 @@
 
 
 
-# Full Feature: Physicians  🩺
+# Full Feature: Physicians 🩺
 
 Within the app, the user should see a `Physicians` panel. Within this panel, the user should be able to:
 
@@ -30,13 +30,16 @@ UPDATE an appointment's details.
 DELETE an appointment.
 
 
-# Partial Feature: Workspaces  💻
+# Partial Feature: Hospitals 🏥
 
-The app will have workspaces that house channels and direct messages. A user should be able to
-invite all users to a workspace.
+* CREATE a hospital that contains its own physicians.
+* READ the list of hospitals and the physicians employed.
 
-CREATE a workspace that contains its own channels and members.
-READ the workspaces that they are currently in.
+
+# Partial Feature: Medical Speciality 💊
+
+* CREATE a field of Medical Speciality (So many to discover!)
+* READ all available Medical Specialities
 
 
 # Partial Feature: Users 👥
